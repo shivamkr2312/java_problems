@@ -12,8 +12,16 @@ This is an AI-assisted learning collection. Each solution is intended for review
 | 002 | Largest of Three Numbers | Easy | [Code](01-basics/LargestOfThree.java) | [Explanation](01-basics/LargestOfThree.md) |
 | 003 | Factorial of a Number | Easy | [Code](01-basics/Factorial.java) | [Explanation](01-basics/Factorial.md) |
 
+## Day 02 — Number manipulation (2026-12-26)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 004 | Sum of Digits | Easy | [Code](02-number-manipulation/SumOfDigits.java) | [Explanation](02-number-manipulation/SumOfDigits.md) |
+| 005 | Reverse a Number | Easy | [Code](02-number-manipulation/ReverseNumber.java) | [Explanation](02-number-manipulation/ReverseNumber.md) |
+| 006 | Palindrome Number | Easy | [Code](02-number-manipulation/PalindromeNumber.java) | [Explanation](02-number-manipulation/PalindromeNumber.md) |
+
 ## Running a solution
 
-Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
+Open a terminal in the corresponding problem folder. Compile the Java file with `javac ClassName.java` and run it with `java ClassName`. For Day 01 assertion-based examples, use `java -ea ClassName`. From Day 02 onward, enter the sample input at the prompt. Java 11+ also supports `java ClassName.java` (add `-ea` for Day 01).
 
 Start with problem 001 and proceed in order. New questions and explanations will be added progressively.
