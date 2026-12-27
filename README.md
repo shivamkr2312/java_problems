@@ -2,7 +2,7 @@
 
 A progressive collection of general interview programming problems, starting with basic logic and moving toward more challenging topics. The problems are language-independent; the implementations use Java.
 
-This is an AI-assisted learning collection. Each solution is intended for review, practice and discussion; independently solved submissions can be identified separately.
+This collection is designed for review, practice and discussion. Try solving each problem independently before reading the explanation and checking the solution.
 
 ## Day 01 — Foundations (2026-12-25)
 
