@@ -20,6 +20,14 @@ This is an AI-assisted learning collection. Each solution is intended for review
 | 005 | Reverse a Number | Easy | [Code](02-number-manipulation/ReverseNumber.java) | [Explanation](02-number-manipulation/ReverseNumber.md) |
 | 006 | Palindrome Number | Easy | [Code](02-number-manipulation/PalindromeNumber.java) | [Explanation](02-number-manipulation/PalindromeNumber.md) |
 
+## Day 03 — Number manipulation continued (2026-12-27)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 007 | Prime Number | Easy | [Code](02-number-manipulation/PrimeNumber.java) | [Explanation](02-number-manipulation/PrimeNumber.md) |
+| 008 | Greatest Common Divisor | Easy | [Code](02-number-manipulation/GreatestCommonDivisor.java) | [Explanation](02-number-manipulation/GreatestCommonDivisor.md) |
+| 009 | Armstrong Number | Easy | [Code](02-number-manipulation/ArmstrongNumber.java) | [Explanation](02-number-manipulation/ArmstrongNumber.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac ClassName.java` and run it with `java ClassName`. For Day 01 assertion-based examples, use `java -ea ClassName`. From Day 02 onward, enter the sample input at the prompt. Java 11+ also supports `java ClassName.java` (add `-ea` for Day 01).
