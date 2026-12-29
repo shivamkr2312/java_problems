@@ -36,6 +36,14 @@ This collection is designed for review, practice and discussion. Try solving eac
 | 011 | Count Vowels and Consonants | Easy | [Code](03-strings/CountVowelsConsonants.java) | [Explanation](03-strings/CountVowelsConsonants.md) |
 | 012 | Reverse a String | Easy | [Code](03-strings/ReverseString.java) | [Explanation](03-strings/ReverseString.md) |
 
+## Day 05 — String processing (2026-12-29)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 013 | Palindrome String | Easy | [Code](03-strings/PalindromeString.java) | [Explanation](03-strings/PalindromeString.md) |
+| 014 | Count Words in a Line | Easy | [Code](03-strings/CountWords.java) | [Explanation](03-strings/CountWords.md) |
+| 015 | Count Occurrences of a Character | Easy | [Code](03-strings/CharacterOccurrences.java) | [Explanation](03-strings/CharacterOccurrences.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac ClassName.java` and run it with `java ClassName`. For Day 01 assertion-based examples, use `java -ea ClassName`. From Day 02 onward, enter the sample input at the prompt. Java 11+ also supports `java ClassName.java` (add `-ea` for Day 01).
