@@ -8,7 +8,7 @@ Read one non-negative Java int n. Print true if n equals the sum of each of its 
 
 ## Intuition
 
-Count digits using integer division as in Day 2. Then take each digit from the original value, multiply it by itself the required number of times starting from 1, and add to the sum. Use do-while so zero is processed once, and long for powers and sum to avoid overflow.
+Count digits using integer division as in the [Sum of Digits](SumOfDigits.md) problem. Then take each digit from the original value, multiply it by itself the required number of times starting from 1, and add to the sum. Use do-while so zero is processed once, and long for powers and sum to avoid overflow.
 
 ## Steps
 
