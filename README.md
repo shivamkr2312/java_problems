@@ -52,6 +52,14 @@ This collection is designed for review, practice and discussion. Try solving eac
 | 017 | Count Positive, Negative and Zero Values | Easy | [Code](04-arrays/CountNumberSigns.java) | [Explanation](04-arrays/CountNumberSigns.md) |
 | 018 | Second Largest Distinct Element | Easy | [Code](04-arrays/SecondLargestDistinct.java) | [Explanation](04-arrays/SecondLargestDistinct.md) |
 
+## Day 07 — Matrix fundamentals (2026-12-31)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 019 | Row Sums of a Matrix | Easy | [Code](05-matrices/MatrixRowSums.java) | [Explanation](05-matrices/MatrixRowSums.md) |
+| 020 | Transpose a Matrix | Easy | [Code](05-matrices/MatrixTranspose.java) | [Explanation](05-matrices/MatrixTranspose.md) |
+| 021 | Diagonal Difference | Easy | [Code](05-matrices/MatrixDiagonalDifference.java) | [Explanation](05-matrices/MatrixDiagonalDifference.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac ClassName.java` and run it with `java ClassName`. For Day 01 assertion-based examples, use `java -ea ClassName`. From Day 02 onward, enter the sample input at the prompt. Java 11+ also supports `java ClassName.java` (add `-ea` for Day 01).
