@@ -57,6 +57,9 @@ This collection is designed for review, practice and discussion. Try solving eac
 | 022 | Sum of First N Natural Numbers (Recursion) | Easy | [Code](06-recursion/RecursiveNaturalSum.java) | [Explanation](06-recursion/RecursiveNaturalSum.md) |
 | 023 | Count Decimal Digits (Recursion) | Easy | [Code](06-recursion/RecursiveDigitCount.java) | [Explanation](06-recursion/RecursiveDigitCount.md) |
 | 024 | Integer Power by Recursive Halving | Easy | [Code](06-recursion/RecursiveIntegerPower.java) | [Explanation](06-recursion/RecursiveIntegerPower.md) |
+| 025 | Count Even Array Elements (Recursion) | Easy | [Code](06-recursion/RecursiveEvenCount.java) | [Explanation](06-recursion/RecursiveEvenCount.md) |
+| 026 | Check Nondecreasing Array (Recursion) | Easy | [Code](06-recursion/RecursiveSortedArray.java) | [Explanation](06-recursion/RecursiveSortedArray.md) |
+| 027 | Remove a Character from a String (Recursion) | Easy | [Code](06-recursion/RecursiveRemoveCharacter.java) | [Explanation](06-recursion/RecursiveRemoveCharacter.md) |
 
 ## Running a solution
 
